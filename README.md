@@ -13,7 +13,7 @@ I'm learning in public, so expect honest notes about what worked, what broke, an
  
 | # | Project | What it does | Stack | Article |
 |---|---------|--------------|-------|---------|
-| 01 | [Human detection with ROS 2](01-human-detection-ros2/) | Detects people from a webcam and announces `human detected` / `no human` on a ROS 2 topic | ROS 2 Jazzy, OpenCV (HOG + SVM), Python | [Learn With Me 6](https://medium.com/@ibrahimhalilbayat) <!-- TODO: replace with the direct link after publishing --> |
+| 01 | [Human detection with ROS 2](01_Human_Detection_with_ROS2/) | Detects people from a webcam and announces `human detected` / `no human` on a ROS 2 topic | ROS 2 Jazzy, OpenCV (HOG + SVM), Python | [Learn With Me 6](https://medium.com/@ibrahimhalilbayat) <!-- TODO: replace with the direct link after publishing --> |
  
 More projects will be added as I go.
  
