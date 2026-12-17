@@ -34,7 +34,7 @@ ComputerVision/
 ├── .gitignore
 ├── tools/
 │   └── ros2_env.bat              # launcher: clean PATH + ROS 2 environment
-└── 01-human-detection-ros2/
+└── 01_Human_Detection_with_ROS2/
     ├── README.md
     ├── cam_publisher.py          # camera node: publishes frames
     └── human_detector.py         # detector node: HOG + SVM people detection
