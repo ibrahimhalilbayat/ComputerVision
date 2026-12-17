@@ -22,7 +22,7 @@ More projects will be added as I go.
 These posts document the setup and the projects in this repository:
  
 - [Learn With Me 5: Installing ROS 2 Jazzy on Windows 10, The Guide I Wish I Had (Including Every Error I Hit)](https://medium.com/@ibrahimhalilbayat/learn-with-me-5-installing-ros-2-jazzy-on-windows-10-the-guide-i-wish-i-had-including-every-error-ba2ea2ccf91f)
-- Learn With Me 6: Detecting Humans with ROS 2 and OpenCV on Windows 10 *(link coming soon)*
+- [Learn With Me 6: Detecting Humans with ROS 2 and OpenCV on Windows 10](https://medium.com/@ibrahimhalilbayat/learn-with-me-6-detecting-humans-with-ros-2-and-opencv-on-windows-10-ec11471cf567?sharedUserId=ibrahimhalilbayat)
  
 All my articles are on my [Medium profile](https://medium.com/@ibrahimhalilbayat).
  
